@@ -2,83 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-        <loc>https://pardn.io/index.html</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>1.0</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?lang=en"/>
+        <loc>https://pardnchiu.github.io/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pardnchiu.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://pardnchiu.github.io/zh/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://pardnchiu.github.io/ja/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://pardnchiu.github.io/ko/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pardnchiu.github.io/"/>
     </url>
     <url>
-        <loc>https://pardn.io/index.html?folder=about</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about?lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about?lang=en"/>
+        <loc>https://pardnchiu.github.io/zh/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pardnchiu.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://pardnchiu.github.io/zh/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://pardnchiu.github.io/ja/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://pardnchiu.github.io/ko/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pardnchiu.github.io/"/>
     </url>
     <url>
-        <loc>https://pardn.io/index.html?folder=about&target=technologies_used</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about&amp;target=technologies_used&amp;lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about&amp;target=technologies_used&amp;lang=en"/>
+        <loc>https://pardnchiu.github.io/ja/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pardnchiu.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://pardnchiu.github.io/zh/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://pardnchiu.github.io/ja/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://pardnchiu.github.io/ko/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pardnchiu.github.io/"/>
     </url>
     <url>
-        <loc>https://pardn.io/index.html?folder=about&target=pricing_model</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>2026-01-02
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about&amp;target=pricing_model&amp;lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about&amp;target=pricing_model&amp;lang=en"/>
-    </url>
-    <url>
-        <loc>https://pardn.io/index.html?folder=about&target=development</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about&amp;target=pricing_model&amp;lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about&amp;target=pricing_model&amp;lang=en"/>
-    </url>
-    <url>
-        <loc>https://pardn.io/index.html?folder=about&target=pricing_details</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about&amp;target=pricing_details&amp;lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about&amp;target=pricing_details&amp;lang=en"/>
-    </url>
-    <url>
-        <loc>https://pardn.io/index.html?folder=about&target=project_maintenance</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about&amp;target=project_maintenance&amp;lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about&amp;target=project_maintenance&amp;lang=en"/>
-    </url>
-    <url>
-        <loc>https://pardn.io/index.html?folder=about&target=faq</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=about&amp;target=faq&amp;lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=about&amp;target=faq&amp;lang=en"/>
-    </url>
-    <url>
-        <loc>https://pardn.io/index.html?folder=ios</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=ios?lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=ios?lang=en"/>
-    </url>
-    <url>
-        <loc>https://pardn.io/index.html?folder=web</loc>
-        <lastmod>2026-01-02</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="zh" href="https://pardn.io/index.html?folder=web?lang=zh"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://pardn.io/index.html?folder=web?lang=en"/>
+        <loc>https://pardnchiu.github.io/ko/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pardnchiu.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://pardnchiu.github.io/zh/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://pardnchiu.github.io/ja/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://pardnchiu.github.io/ko/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pardnchiu.github.io/"/>
     </url>
 </urlset>

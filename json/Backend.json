@@ -2,339 +2,511 @@
   {
     "type": "link",
     "title": {
-      "zh": "go-pve-qemu",
-      "en": "go-pve-qemu"
+      "en": "Agenvoy",
+      "zh": "Agenvoy",
+      "ja": "Agenvoy",
+      "ko": "Agenvoy"
     },
     "subtitle": {
-      "zh": "服務/虛擬化",
-      "en": "Services/Virtualization"
+      "en": "AI",
+      "zh": "AI",
+      "ja": "AI",
+      "ko": "AI"
     },
-    "href": "https://github.com/pardnchiu/go-pve-qemu",
+    "href": "https://agenvoy.com/",
+    "image": "https://avatars.githubusercontent.com/u/260084267?s=200&v=4"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "go-llm-router",
+      "zh": "go-llm-router",
+      "ja": "go-llm-router",
+      "ko": "go-llm-router"
+    },
+    "subtitle": {
+      "en": "AI",
+      "zh": "AI",
+      "ja": "AI",
+      "ko": "AI"
+    },
+    "href": "https://go-llm-router.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
-      "zh": "go-faas",
-      "en": "go-faas"
+      "en": "ToriiDB",
+      "zh": "ToriiDB",
+      "ja": "ToriiDB",
+      "ko": "ToriiDB"
     },
     "subtitle": {
-      "zh": "服務/無伺服器架構",
-      "en": "Services/Serverless"
+      "en": "AI",
+      "zh": "AI",
+      "ja": "AI",
+      "ko": "AI"
     },
-    "href": "https://github.com/pardnchiu/go-faas",
+    "href": "https://toriidb.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
-      "zh": "JsonDB",
-      "en": "JsonDB"
+      "en": "HakoRun",
+      "zh": "HakoRun",
+      "ja": "HakoRun",
+      "ko": "HakoRun"
     },
     "subtitle": {
-      "zh": "服務/資料庫",
-      "en": "Services/Database"
+      "en": "Infrastructure",
+      "zh": "基礎設施",
+      "ja": "インフラストラクチャ",
+      "ko": "인프라"
     },
-    "href": "https://github.com/pardnchiu/jsondb",
+    "href": "https://hakorun.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
-      "zh": "web-monitor",
-      "en": "web-monitor"
+      "en": "QemuRun-pve",
+      "zh": "QemuRun-pve",
+      "ja": "QemuRun-pve",
+      "ko": "QemuRun-pve"
     },
     "subtitle": {
-      "zh": "服務/其他",
-      "en": "Services/Others"
+      "en": "Infrastructure",
+      "zh": "基礎設施",
+      "ja": "インフラストラクチャ",
+      "ko": "인프라"
     },
-    "href": "https://github.com/pardnchiu/web-monitor",
+    "href": "https://qemurun-pve.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
-      "zh": "rss-reader",
-      "en": "rss-reader"
-    },
-    "subtitle": {
-      "zh": "服務/其他",
-      "en": "Services/Others"
-    },
-    "href": "https://github.com/pardnchiu/rss-reader",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "cim-prototype",
-      "en": "cim-prototype"
-    },
-    "subtitle": {
-      "zh": "服務/其他",
-      "en": "Services/Others"
-    },
-    "href": "https://github.com/pardnchiu/cim-prototype",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "go-image-server",
-      "en": "go-image-server"
-    },
-    "subtitle": {
-      "zh": "服務/其他",
-      "en": "Services/Others"
-    },
-    "href": "https://github.com/pardnchiu/go-image-server",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "node-image-server",
-      "en": "node-image-server"
-    },
-    "subtitle": {
-      "zh": "服務/其他",
-      "en": "Services/Others"
-    },
-    "href": "https://github.com/pardnchiu/node-image-server",
-    "image": "https://skillicons.dev/icons?i=nodejs"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "go-pg",
-      "en": "go-pg"
-    },
-    "subtitle": {
-      "zh": "套件/資料庫連線",
-      "en": "Packages/Database Client"
-    },
-    "href": "https://github.com/pardnchiu/go-pg",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "go-mysql",
-      "en": "go-mysql"
-    },
-    "subtitle": {
-      "zh": "套件/資料庫連線",
-      "en": "Packages/Database Client"
-    },
-    "href": "https://github.com/pardnchiu/go-mysql",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "node-mysql-pool",
-      "en": "node-mysql-pool"
-    },
-    "subtitle": {
-      "zh": "套件/資料庫連線",
-      "en": "Packages/Database Client"
-    },
-    "href": "https://github.com/pardnchiu/node-mysql-pool",
-    "image": "https://skillicons.dev/icons?i=nodejs"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "php-mysql-cli",
-      "en": "php-mysql-cli"
-    },
-    "subtitle": {
-      "zh": "套件/資料庫連線",
-      "en": "Packages/Database Client"
-    },
-    "href": "https://github.com/pardnchiu/php-mysql-cli",
-    "image": "https://skillicons.dev/icons?i=php"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "go-redis-fallback",
-      "en": "go-redis-fallback"
-    },
-    "subtitle": {
-      "zh": "套件/快取與會話",
-      "en": "Packages/Cache & Session"
-    },
-    "href": "https://github.com/pardnchiu/go-redis-fallback",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "php-redis-cli",
-      "en": "php-redis-cli"
-    },
-    "subtitle": {
-      "zh": "套件/快取與會話",
-      "en": "Packages/Cache & Session"
-    },
-    "href": "https://github.com/pardnchiu/php-redis-cli",
-    "image": "https://skillicons.dev/icons?i=php"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "php-cache-fallback",
-      "en": "php-cache-fallback"
-    },
-    "subtitle": {
-      "zh": "套件/快取與會話",
-      "en": "Packages/Cache & Session"
-    },
-    "href": "https://github.com/pardnchiu/php-cache-fallback",
-    "image": "https://skillicons.dev/icons?i=php"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "php-session-fallback",
-      "en": "php-session-fallback"
-    },
-    "subtitle": {
-      "zh": "套件/快取與會話",
-      "en": "Packages/Cache & Session"
-    },
-    "href": "https://github.com/pardnchiu/php-session-fallback",
-    "image": "https://skillicons.dev/icons?i=php"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "go-ip-sentry",
-      "en": "go-ip-sentry"
-    },
-    "subtitle": {
-      "zh": "套件/身份驗證與安全",
-      "en": "Packages/Authentication & Security"
-    },
-    "href": "https://github.com/pardnchiu/go-ip-sentry",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "go-jwt",
-      "en": "go-jwt"
-    },
-    "subtitle": {
-      "zh": "套件/身份驗證與安全",
-      "en": "Packages/Authentication & Security"
-    },
-    "href": "https://github.com/pardnchiu/go-jwt",
-    "image": "https://skillicons.dev/icons?i=go"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "node-jwt-auth",
-      "en": "node-jwt-auth"
-    },
-    "subtitle": {
-      "zh": "套件/身份驗證與安全",
-      "en": "Packages/Authentication & Security"
-    },
-    "href": "https://github.com/pardnchiu/node-jwt-auth",
-    "image": "https://skillicons.dev/icons?i=nodejs"
-  },
-  {
-    "type": "link",
-    "title": {
+      "en": "go-queue",
       "zh": "go-queue",
-      "en": "go-queue"
+      "ja": "go-queue",
+      "ko": "go-queue"
     },
     "subtitle": {
-      "zh": "套件/工具庫",
-      "en": "Packages/Utilities"
+      "en": "Libraries",
+      "zh": "函式庫",
+      "ja": "ライブラリ",
+      "ko": "라이브러리"
     },
-    "href": "https://github.com/pardnchiu/go-queue",
+    "href": "https://go-queue.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
+      "en": "go-scheduler",
       "zh": "go-scheduler",
-      "en": "go-scheduler"
+      "ja": "go-scheduler",
+      "ko": "go-scheduler"
     },
     "subtitle": {
-      "zh": "套件/工具庫",
-      "en": "Packages/Utilities"
+      "en": "Libraries",
+      "zh": "函式庫",
+      "ja": "ライブラリ",
+      "ko": "라이브러리"
     },
-    "href": "https://github.com/pardnchiu/go-scheduler",
+    "href": "https://go-scheduler.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
-      "zh": "go-logger",
-      "en": "go-logger"
+      "en": "go-jwt",
+      "zh": "go-jwt",
+      "ja": "go-jwt",
+      "ko": "go-jwt"
     },
     "subtitle": {
-      "zh": "套件/工具庫",
-      "en": "Packages/Utilities"
+      "en": "Libraries",
+      "zh": "函式庫",
+      "ja": "ライブラリ",
+      "ko": "라이브러리"
     },
-    "href": "https://github.com/pardnchiu/go-logger",
+    "href": "https://go-jwt.pardn.io",
     "image": "https://skillicons.dev/icons?i=go"
   },
   {
     "type": "link",
     "title": {
-      "zh": "php-mailer",
-      "en": "php-mailer"
+      "en": "go-browser",
+      "zh": "go-browser",
+      "ja": "go-browser",
+      "ko": "go-browser"
     },
     "subtitle": {
-      "zh": "套件/工具庫",
-      "en": "Packages/Utilities"
+      "en": "Go / AI Agent",
+      "zh": "Go／AI Agent",
+      "ja": "Go / AI Agent",
+      "ko": "Go / AI Agent"
     },
-    "href": "https://github.com/pardnchiu/php-mailer",
+    "href": "https://go-browser.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "go-bot",
+      "zh": "go-bot",
+      "ja": "go-bot",
+      "ko": "go-bot"
+    },
+    "subtitle": {
+      "en": "Go / AI Agent",
+      "zh": "Go／AI Agent",
+      "ja": "Go / AI Agent",
+      "ko": "Go / AI Agent"
+    },
+    "href": "https://go-bot.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "KuraDB",
+      "zh": "KuraDB",
+      "ja": "KuraDB",
+      "ko": "KuraDB"
+    },
+    "subtitle": {
+      "en": "Go / AI Agent",
+      "zh": "Go／AI Agent",
+      "ja": "Go / AI Agent",
+      "ko": "Go / AI Agent"
+    },
+    "href": "https://kuradb.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) cim-prototype",
+      "zh": "（封存）cim-prototype",
+      "ja": "（アーカイブ）cim-prototype",
+      "ko": "(보관됨) cim-prototype"
+    },
+    "subtitle": {
+      "en": "Go / AI Agent",
+      "zh": "Go／AI Agent",
+      "ja": "Go / AI Agent",
+      "ko": "Go / AI Agent"
+    },
+    "href": "https://github.com/pardnio/cim-prototype",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "PodRun",
+      "zh": "PodRun",
+      "ja": "PodRun",
+      "ko": "PodRun"
+    },
+    "subtitle": {
+      "en": "Go / Infra",
+      "zh": "Go／基礎設施",
+      "ja": "Go / インフラ",
+      "ko": "Go / 인프라"
+    },
+    "href": "https://podrun.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-image-server",
+      "zh": "（封存）go-image-server",
+      "ja": "（アーカイブ）go-image-server",
+      "ko": "(보관됨) go-image-server"
+    },
+    "subtitle": {
+      "en": "Go / Infra",
+      "zh": "Go／基礎設施",
+      "ja": "Go / インフラ",
+      "ko": "Go / 인프라"
+    },
+    "href": "https://go-image-server.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-ip-sentry",
+      "zh": "（封存）go-ip-sentry",
+      "ja": "（アーカイブ）go-ip-sentry",
+      "ko": "(보관됨) go-ip-sentry"
+    },
+    "subtitle": {
+      "en": "Go / Toolkit",
+      "zh": "Go／工具組",
+      "ja": "Go / ツールキット",
+      "ko": "Go / 툴킷"
+    },
+    "href": "https://go-ip-sentry.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-redis-fallback",
+      "zh": "（封存）go-redis-fallback",
+      "ja": "（アーカイブ）go-redis-fallback",
+      "ko": "(보관됨) go-redis-fallback"
+    },
+    "subtitle": {
+      "en": "Go / Toolkit",
+      "zh": "Go／工具組",
+      "ja": "Go / ツールキット",
+      "ko": "Go / 툴킷"
+    },
+    "href": "https://go-redis-fallback.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-web-monitor",
+      "zh": "（封存）go-web-monitor",
+      "ja": "（アーカイブ）go-web-monitor",
+      "ko": "(보관됨) go-web-monitor"
+    },
+    "subtitle": {
+      "en": "Go / Toolkit",
+      "zh": "Go／工具組",
+      "ja": "Go / ツールキット",
+      "ko": "Go / 툴킷"
+    },
+    "href": "https://go-web-monitor.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-rss-reader",
+      "zh": "（封存）go-rss-reader",
+      "ja": "（アーカイブ）go-rss-reader",
+      "ko": "(보관됨) go-rss-reader"
+    },
+    "subtitle": {
+      "en": "Go / Toolkit",
+      "zh": "Go／工具組",
+      "ja": "Go / ツールキット",
+      "ko": "Go / 툴킷"
+    },
+    "href": "https://go-rss-reader.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-rest-client",
+      "zh": "（封存）go-rest-client",
+      "ja": "（アーカイブ）go-rest-client",
+      "ko": "(보관됨) go-rest-client"
+    },
+    "subtitle": {
+      "en": "Go / Toolkit",
+      "zh": "Go／工具組",
+      "ja": "Go / ツールキット",
+      "ko": "Go / 툴킷"
+    },
+    "href": "https://go-rest-client.pardn.io",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) go-logger",
+      "zh": "（封存）go-logger",
+      "ja": "（アーカイブ）go-logger",
+      "ko": "(보관됨) go-logger"
+    },
+    "subtitle": {
+      "en": "Go / Toolkit",
+      "zh": "Go／工具組",
+      "ja": "Go / ツールキット",
+      "ko": "Go / 툴킷"
+    },
+    "href": "https://github.com/pardnio/go-logger",
+    "image": "https://skillicons.dev/icons?i=go"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) node-image-server",
+      "zh": "（封存）node-image-server",
+      "ja": "（アーカイブ）node-image-server",
+      "ko": "(보관됨) node-image-server"
+    },
+    "subtitle": {
+      "en": "Node.js",
+      "zh": "Node.js",
+      "ja": "Node.js",
+      "ko": "Node.js"
+    },
+    "href": "https://node-image-server.pardn.io",
+    "image": "https://skillicons.dev/icons?i=typescript"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) node-jwt-auth",
+      "zh": "（封存）node-jwt-auth",
+      "ja": "（アーカイブ）node-jwt-auth",
+      "ko": "(보관됨) node-jwt-auth"
+    },
+    "subtitle": {
+      "en": "Node.js",
+      "zh": "Node.js",
+      "ja": "Node.js",
+      "ko": "Node.js"
+    },
+    "href": "https://node-jwt-auth.pardn.io",
+    "image": "https://skillicons.dev/icons?i=typescript"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) node-mysql-pool",
+      "zh": "（封存）node-mysql-pool",
+      "ja": "（アーカイブ）node-mysql-pool",
+      "ko": "(보관됨) node-mysql-pool"
+    },
+    "subtitle": {
+      "en": "Node.js",
+      "zh": "Node.js",
+      "ja": "Node.js",
+      "ko": "Node.js"
+    },
+    "href": "https://node-mysql-pool.pardn.io",
+    "image": "https://skillicons.dev/icons?i=typescript"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) php-async",
+      "zh": "（封存）php-async",
+      "ja": "（アーカイブ）php-async",
+      "ko": "(보관됨) php-async"
+    },
+    "subtitle": {
+      "en": "PHP",
+      "zh": "PHP",
+      "ja": "PHP",
+      "ko": "PHP"
+    },
+    "href": "https://github.com/pardnio/php-async",
     "image": "https://skillicons.dev/icons?i=php"
   },
   {
     "type": "link",
     "title": {
-      "zh": "php-async",
-      "en": "php-async"
+      "en": "(Archive) php-mysql-cli",
+      "zh": "（封存）php-mysql-cli",
+      "ja": "（アーカイブ）php-mysql-cli",
+      "ko": "(보관됨) php-mysql-cli"
     },
     "subtitle": {
-      "zh": "套件/工具庫",
-      "en": "Packages/Utilities"
+      "en": "PHP",
+      "zh": "PHP",
+      "ja": "PHP",
+      "ko": "PHP"
     },
-    "href": "https://github.com/pardnchiu/php-async",
+    "href": "https://github.com/pardnio/php-mysql-cli",
     "image": "https://skillicons.dev/icons?i=php"
   },
   {
     "type": "link",
     "title": {
-      "zh": "pdpve",
-      "en": "pdpve"
+      "en": "(Archive) php-redis-cli",
+      "zh": "（封存）php-redis-cli",
+      "ja": "（アーカイブ）php-redis-cli",
+      "ko": "(보관됨) php-redis-cli"
     },
     "subtitle": {
-      "zh": "腳本",
-      "en": "Scripts"
+      "en": "PHP",
+      "zh": "PHP",
+      "ja": "PHP",
+      "ko": "PHP"
     },
-    "href": "https://github.com/pardnchiu/pdpve",
+    "href": "https://github.com/pardnio/php-redis-cli",
+    "image": "https://skillicons.dev/icons?i=php"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) php-cache-fallback",
+      "zh": "（封存）php-cache-fallback",
+      "ja": "（アーカイブ）php-cache-fallback",
+      "ko": "(보관됨) php-cache-fallback"
+    },
+    "subtitle": {
+      "en": "PHP",
+      "zh": "PHP",
+      "ja": "PHP",
+      "ko": "PHP"
+    },
+    "href": "https://github.com/pardnio/php-cache-fallback",
+    "image": "https://skillicons.dev/icons?i=php"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) php-session-fallback",
+      "zh": "（封存）php-session-fallback",
+      "ja": "（アーカイブ）php-session-fallback",
+      "ko": "(보관됨) php-session-fallback"
+    },
+    "subtitle": {
+      "en": "PHP",
+      "zh": "PHP",
+      "ja": "PHP",
+      "ko": "PHP"
+    },
+    "href": "https://github.com/pardnio/php-session-fallback",
+    "image": "https://skillicons.dev/icons?i=php"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) php-mailer",
+      "zh": "（封存）php-mailer",
+      "ja": "（アーカイブ）php-mailer",
+      "ko": "(보관됨) php-mailer"
+    },
+    "subtitle": {
+      "en": "PHP",
+      "zh": "PHP",
+      "ja": "PHP",
+      "ko": "PHP"
+    },
+    "href": "https://github.com/pardnio/php-mailer",
+    "image": "https://skillicons.dev/icons?i=php"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) pdpve",
+      "zh": "（封存）pdpve",
+      "ja": "（アーカイブ）pdpve",
+      "ko": "(보관됨) pdpve"
+    },
+    "subtitle": {
+      "en": "Infra / Shell",
+      "zh": "Infra／Shell",
+      "ja": "Infra / Shell",
+      "ko": "Infra / Shell"
+    },
+    "href": "https://github.com/pardnio/pdpve",
     "image": "https://skillicons.dev/icons?i=bash"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "c2hat-relay",
-      "en": "c2hat-relay"
-    },
-    "subtitle": {
-      "zh": "雲端函式",
-      "en": "Edge Functions"
-    },
-    "href": "https://github.com/pardnchiu/c2hat-relay",
-    "image": "https://skillicons.dev/icons?i=nodejs"
   }
 ]

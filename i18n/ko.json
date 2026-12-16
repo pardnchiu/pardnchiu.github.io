@@ -1,0 +1,9 @@
+{
+  "hello": "Hi<p>안녕하세요</p><span>👋</span>",
+  "name": "Pardn Chiu입니다",
+  "title": "Software Architect",
+  "content": "iOS로 시작해 웹 프런트엔드와 백엔드에 능숙하며,<br>현재는 AI 에이전트와 Go 가상화 인프라에 집중하고 있습니다.<br><em>Show code, not just words<br>자세한 프로필은 <a href=\"https://pardn.io/ko/\">PARDN.IO</a></em>",
+  "social": "연락하기",
+  "contact": " ",
+  "about": "소개"
+}

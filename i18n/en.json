@@ -1,9 +1,9 @@
 {
   "hello": "Hi<p>STRANGER</p><span>👋</span>",
   "name": "I'm Pardn Chiu",
-  "title": "Technical Architect",
-  "content": "Specializing in IT room design, virtualization platforms,<br>full-stack development, and native iOS/macOS development.<br><em>Sharing only my independently developed projects.</em>",
-  "social": "SOCIALS",
-  "contact": "GET IN TOUCH",
+  "title": "Software Architect",
+  "content": "Started in iOS, expert in web frontend and backend,<br>now focused on AI agents and Go virtualization infrastructure.<br><em>Show code, not just words<br>Full profile at <a href=\"https://pardn.io/\">PARDN.IO</a></em>",
+  "social": "CONTACT ME",
+  "contact": " ",
   "about": "About"
 }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pardnchiu.github.io/sitemap.xml

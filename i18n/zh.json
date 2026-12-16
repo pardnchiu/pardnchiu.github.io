@@ -1,9 +1,9 @@
 {
   "hello": "Hi<p>朋友</p><span>👋</span>",
   "name": "我叫邱敬幃",
-  "title": "Technical Architect",
-  "content": "專精機房規劃、虛擬化平台、後端服務與套件、<br>自研前端框架，以及 iOS/macOS 原生開發<br><em>僅分享自己個人的項目</em>",
-  "social": "社群平台",
-  "contact": "與我聯繫",
+  "title": "Software Architect",
+  "content": "從 iOS 起家，精通網站前後端，<br>目前專注在 AI Agent 與 Go 虛擬化基礎設施。<br><em>Show code, not just words<br>完整介紹請見 <a href=\"https://pardn.io/zh/\">PARDN.IO</a></em>",
+  "social": "聯絡我",
+  "contact": " ",
   "about": "關於我"
 }

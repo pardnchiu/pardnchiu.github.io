@@ -192,6 +192,40 @@ body {
             a {
                 text-decoration: none;
             }
+
+            .langs {
+                display: flex;
+                align-items: center;
+                gap: $_4;
+            }
+
+            a.lang {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: $_20;
+                height: $_20;
+                border-radius: 50%;
+                background-color: #00000026;
+                color: #000;
+                font-size: 0.5rem;
+                font-weight: 700;
+                letter-spacing: 0;
+                transition: 0.3s;
+
+                &[aria-current="page"] {
+                    background-color: #000;
+                    color: #fff;
+                }
+
+                @media (hover: hover) {
+
+                    &:hover {
+                        background-color: #000;
+                        color: #fff;
+                    }
+                }
+            }
         }
     }
 
@@ -340,6 +374,11 @@ body {
                         -webkit-background-clip: text;
                         animation: moveBackground 2s ease-in-out infinite;
                         -webkit-background-clip: text;
+
+                        a {
+                            font-weight: 700;
+                            text-decoration: none;
+                        }
                     }
 
                     @keyframes moveBackground {

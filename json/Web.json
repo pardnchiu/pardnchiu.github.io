@@ -2,51 +2,67 @@
   {
     "type": "link",
     "title": {
-      "zh": "QuickUI: 輕量化前端框架",
-      "en": "QuickUI"
+      "en": "NanoMD",
+      "zh": "NanoMD",
+      "ja": "NanoMD",
+      "ko": "NanoMD"
     },
     "subtitle": {
-      "zh": "資源庫/JavaScript & TypeScript",
-      "en": "Library/JavaScript & TypeScript"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://quickui.pardn.io/",
+    "href": "https://nanomd.pardn.io",
     "image": "https://skillicons.dev/icons?i=typescript"
   },
   {
     "type": "link",
     "title": {
-      "zh": "NanoMD",
-      "en": "NanoMD"
+      "en": "QuickUI",
+      "zh": "QuickUI",
+      "ja": "QuickUI",
+      "ko": "QuickUI"
     },
     "subtitle": {
-      "zh": "資源庫/JavaScript & TypeScript",
-      "en": "Library/JavaScript & TypeScript"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://nanomd.pardn.io/",
+    "href": "https://quickui.pardn.io",
     "image": "https://skillicons.dev/icons?i=javascript"
   },
   {
     "type": "link",
     "title": {
+      "en": "NanoJSON",
       "zh": "NanoJSON",
-      "en": "NanoJSON"
+      "ja": "NanoJSON",
+      "ko": "NanoJSON"
     },
     "subtitle": {
-      "zh": "資源庫/JavaScript & TypeScript",
-      "en": "Library/JavaScript & TypeScript"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://nanojson.pardn.io/",
+    "href": "https://nanojson.pardn.io",
     "image": "https://skillicons.dev/icons?i=javascript"
   },
   {
     "type": "link",
     "title": {
-      "zh": "FlexPlyr: 多風格媒體播放器",
-      "en": "FlexPlyr"
+      "en": "(Archive) FlexPlyr",
+      "zh": "（封存）FlexPlyr",
+      "ja": "（アーカイブ）FlexPlyr",
+      "ko": "(보관됨) FlexPlyr"
     },
     "subtitle": {
-      "zh": "資源庫/JavaScript & TypeScript",
-      "en": "Library/JavaScript & TypeScript"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
     "href": "https://flexplyr.pardn.io",
     "image": "https://skillicons.dev/icons?i=javascript"
@@ -54,12 +70,16 @@
   {
     "type": "link",
     "title": {
-      "zh": "RenderJS 前端擴展",
-      "en": "RenderJS"
+      "en": "(Archive) RenderJS",
+      "zh": "（封存）RenderJS",
+      "ja": "（アーカイブ）RenderJS",
+      "ko": "(보관됨) RenderJS"
     },
     "subtitle": {
-      "zh": "資源庫/JavaScript & TypeScript",
-      "en": "Library/JavaScript & TypeScript"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
     "href": "https://renderjs.pardn.io",
     "image": "https://skillicons.dev/icons?i=javascript"
@@ -67,12 +87,16 @@
   {
     "type": "link",
     "title": {
-      "zh": "pdf2image",
-      "en": "pdf2image"
+      "en": "(Archive) pdf2image",
+      "zh": "（封存）pdf2image",
+      "ja": "（アーカイブ）pdf2image",
+      "ko": "(보관됨) pdf2image"
     },
     "subtitle": {
-      "zh": "資源庫/JavaScript & TypeScript",
-      "en": "Library/JavaScript & TypeScript"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
     "href": "https://pdf2image.pardn.io",
     "image": "https://skillicons.dev/icons?i=javascript"
@@ -80,131 +104,188 @@
   {
     "type": "link",
     "title": {
-      "zh": "ExSwift: 聲明式語法擴展",
-      "en": "ExSwift"
+      "en": "(Archive) demo-web",
+      "zh": "（封存）demo-web",
+      "ja": "（アーカイブ）demo-web",
+      "ko": "(보관됨) demo-web"
     },
     "subtitle": {
-      "zh": "資源庫/Swift",
-      "en": "Library/Swift"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://github.com/pardnchiu/ExSwift",
-    "image": "https://skillicons.dev/icons?i=swift"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "demo-web",
-      "en": "demo-web"
-    },
-    "subtitle": {
-      "zh": "範例/網站",
-      "en": "Demo/Website"
-    },
-    "href": "https://pardnchiu.github.io/demo-web",
+    "href": "https://demo-web.pardn.io",
     "image": "https://skillicons.dev/icons?i=html"
   },
   {
     "type": "link",
     "title": {
-      "zh": "DeskUI",
-      "en": "DeskUI"
+      "en": "(Archive) WebUI",
+      "zh": "（封存）WebUI",
+      "ja": "（アーカイブ）WebUI",
+      "ko": "(보관됨) WebUI"
     },
     "subtitle": {
-      "zh": "範例/網站",
-      "en": "Demo/Website"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://pardnchiu.github.io/deskui",
+    "href": "https://pardnio.github.io/WebUI/",
     "image": "https://skillicons.dev/icons?i=html"
   },
   {
     "type": "link",
     "title": {
-      "zh": "WebUI",
-      "en": "WebUI"
+      "en": "(Archive) AdminUI",
+      "zh": "（封存）AdminUI",
+      "ja": "（アーカイブ）AdminUI",
+      "ko": "(보관됨) AdminUI"
     },
     "subtitle": {
-      "zh": "範例/網站",
-      "en": "Demo/Website"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://webui.pardn.io/",
+    "href": "https://pardnio.github.io/AdminUI/",
     "image": "https://skillicons.dev/icons?i=html"
   },
   {
     "type": "link",
     "title": {
-      "zh": "AdminUI",
-      "en": "AdminUI"
+      "en": "(Archive) DeskUI",
+      "zh": "（封存）DeskUI",
+      "ja": "（アーカイブ）DeskUI",
+      "ko": "(보관됨) DeskUI"
     },
     "subtitle": {
-      "zh": "範例/網站",
-      "en": "Demo/Website"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://adminui.pardn.io/",
-    "image": "https://skillicons.dev/icons?i=html"
+    "href": "https://pardnio.github.io/DeskUI/",
+    "image": "https://skillicons.dev/icons?i=javascript"
   },
   {
     "type": "link",
     "title": {
-      "zh": "demo-swiftui",
-      "en": "demo-swiftui"
+      "en": "(Archive) css-pokemon-quest",
+      "zh": "（封存）css-pokemon-quest",
+      "ja": "（アーカイブ）css-pokemon-quest",
+      "ko": "(보관됨) css-pokemon-quest"
     },
     "subtitle": {
-      "zh": "範例/iOS",
-      "en": "Demo/iOS"
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
     },
-    "href": "https://github.com/pardnchiu/demo-swiftui",
-    "image": "https://skillicons.dev/icons?i=swift"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "demo-swift-firebase-messaging",
-      "en": "demo-swift-firebase-messaging"
-    },
-    "subtitle": {
-      "zh": "範例/iOS",
-      "en": "Demo/iOS"
-    },
-    "href": "https://github.com/pardnchiu/demo-swift-firebase-messaging",
-    "image": "https://skillicons.dev/icons?i=swift"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "demo-swift-moneybook",
-      "en": "demo-swift-moneybook"
-    },
-    "subtitle": {
-      "zh": "範例/iOS",
-      "en": "Demo/iOS"
-    },
-    "href": "https://github.com/pardnchiu/demo-swift-moneybook",
-    "image": "https://skillicons.dev/icons?i=swift"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "SkilliconsPicker",
-      "en": "SkilliconsPicker"
-    },
-    "subtitle": {
-      "zh": "其他/網站",
-      "en": "Others/Website"
-    },
-    "href": "https://pardnchiu.github.io/SkilliconsPicker",
-    "image": "https://skillicons.dev/icons?i=html"
-  },
-  {
-    "type": "link",
-    "title": {
-      "zh": "Pokemon Quest",
-      "en": "Pokemon Quest"
-    },
-    "subtitle": {
-      "zh": "其他/CSS",
-      "en": "Others/CSS"
-    },
-    "href": "https://pardnchiu.github.io/css-pokemon-quest",
+    "href": "https://pardnio.github.io/css-pokemon-quest/",
     "image": "https://skillicons.dev/icons?i=css"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) SkilliconsPicker",
+      "zh": "（封存）SkilliconsPicker",
+      "ja": "（アーカイブ）SkilliconsPicker",
+      "ko": "(보관됨) SkilliconsPicker"
+    },
+    "subtitle": {
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
+    },
+    "href": "https://pardnio.github.io/SkilliconsPicker/",
+    "image": "https://skillicons.dev/icons?i=html"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) web-admin-20220917",
+      "zh": "（封存）web-admin-20220917",
+      "ja": "（アーカイブ）web-admin-20220917",
+      "ko": "(보관됨) web-admin-20220917"
+    },
+    "subtitle": {
+      "en": "Frontend",
+      "zh": "前端",
+      "ja": "フロントエンド",
+      "ko": "프런트엔드"
+    },
+    "href": "https://pardnio.github.io/web-admin-20220917/",
+    "image": "https://skillicons.dev/icons?i=html"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) ExSwift",
+      "zh": "（封存）ExSwift",
+      "ja": "（アーカイブ）ExSwift",
+      "ko": "(보관됨) ExSwift"
+    },
+    "subtitle": {
+      "en": "iOS",
+      "zh": "iOS",
+      "ja": "iOS",
+      "ko": "iOS"
+    },
+    "href": "https://github.com/pardnio/ExSwift",
+    "image": "https://skillicons.dev/icons?i=swift"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) demo-swiftui",
+      "zh": "（封存）demo-swiftui",
+      "ja": "（アーカイブ）demo-swiftui",
+      "ko": "(보관됨) demo-swiftui"
+    },
+    "subtitle": {
+      "en": "iOS",
+      "zh": "iOS",
+      "ja": "iOS",
+      "ko": "iOS"
+    },
+    "href": "https://github.com/pardnio/demo-swiftui",
+    "image": "https://skillicons.dev/icons?i=swift"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) demo-swift-firebase-messaging",
+      "zh": "（封存）demo-swift-firebase-messaging",
+      "ja": "（アーカイブ）demo-swift-firebase-messaging",
+      "ko": "(보관됨) demo-swift-firebase-messaging"
+    },
+    "subtitle": {
+      "en": "iOS",
+      "zh": "iOS",
+      "ja": "iOS",
+      "ko": "iOS"
+    },
+    "href": "https://github.com/pardnio/demo-swift-firebase-messaging",
+    "image": "https://skillicons.dev/icons?i=swift"
+  },
+  {
+    "type": "link",
+    "title": {
+      "en": "(Archive) demo-swift-moneybook",
+      "zh": "（封存）demo-swift-moneybook",
+      "ja": "（アーカイブ）demo-swift-moneybook",
+      "ko": "(보관됨) demo-swift-moneybook"
+    },
+    "subtitle": {
+      "en": "iOS",
+      "zh": "iOS",
+      "ja": "iOS",
+      "ko": "iOS"
+    },
+    "href": "https://github.com/pardnio/demo-swift-moneybook",
+    "image": "https://skillicons.dev/icons?i=swift"
   }
 ]

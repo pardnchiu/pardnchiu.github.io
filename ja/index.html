@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="robots" content="index, follow">
+
+    <title>邱敬幃 (Pardn Chiu)｜AIエージェント・Go インフラ アーキテクト・ポートフォリオ</title>
+    <meta name="description" content="台湾のソフトウェアアーキテクト邱敬幃 (Pardn Chiu) のオープンソースポートフォリオです。Go、ローカル AI エージェント、仮想化インフラに注力し、Agenvoy、ToriiDB、HakoRun、NanoMD などを公開しています。詳しいプロフィールは pardn.io へ。">
+    <meta name="keywords" content="邱敬幃, Pardn Chiu, pardnchiu, ソフトウェアアーキテクト, AIエージェント, Go, 仮想化, インフラ, Agenvoy, ToriiDB, HakoRun, QemuRun-pve, NanoMD, QuickUI, ポートフォリオ">
+    <meta name="author" content="邱敬幃 Pardn Chiu">
+    <link rel="author" href="https://pardn.io/">
+    <link rel="canonical" href="https://pardnchiu.github.io/ja/">
+    <link rel="alternate" hreflang="en" href="https://pardnchiu.github.io/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://pardnchiu.github.io/zh/">
+    <link rel="alternate" hreflang="ja" href="https://pardnchiu.github.io/ja/">
+    <link rel="alternate" hreflang="ko" href="https://pardnchiu.github.io/ko/">
+    <link rel="alternate" hreflang="x-default" href="https://pardnchiu.github.io/">
+    <link rel="me" href="https://pardn.io/">
+
+    <link rel="icon" href="https://pardn.io/logo.jpg" type="image/jpeg">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="邱敬幃 (Pardn Chiu)｜AIエージェント・Go インフラ アーキテクト・ポートフォリオ">
+    <meta property="og:description" content="台湾のアーキテクトのポートフォリオ：Go、ローカル AI エージェント、仮想化インフラ。Agenvoy、ToriiDB、HakoRun、NanoMD。">
+    <meta property="og:image" content="https://pardnchiu.github.io/image/cover.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="800">
+    <meta property="og:url" content="https://pardnchiu.github.io/ja/">
+    <meta property="og:site_name" content="Pardn Chiu">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ko_KR">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@pardnchiu">
+    <meta name="twitter:title" content="邱敬幃 (Pardn Chiu)｜AIエージェント・Go インフラ アーキテクト・ポートフォリオ">
+    <meta name="twitter:description" content="台湾のアーキテクトのポートフォリオ：Go、ローカル AI エージェント、仮想化インフラ。Agenvoy、ToriiDB、HakoRun、NanoMD。">
+    <meta name="twitter:image" content="https://pardnchiu.github.io/image/cover.jpg">
+
+    <!-- Google Verification -->
+    <meta name="google-site-verification" content="YQQ2f6AchR8dcb55Az2BYd_mw4TrP0J1RApD-v2v65Y">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5VYEZPVXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-L5VYEZPVXX');
+    </script>
+
+    <!-- Preload and Preconnect -->
+    <!-- link -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" as="style">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/@pardnchiu/quickui@1.0.0/dist/QuickUI.js" as="script">
+    <script src="https://cdn.jsdelivr.net/npm/@pardnchiu/quickui@1.0.0/dist/QuickUI.js" copyright="Pardn Ltd"></script>
+
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/@pardnchiu/nanomd@2.0.16/dist/parser.js" as="script">
+    <script src="https://cdn.jsdelivr.net/npm/@pardnchiu/nanomd@2.0.16/dist/parser.js"></script>
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&display=swaps" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&display=swap" rel="stylesheet">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Local Resources -->
+    <link rel="stylesheet" href="/css/index.css">
+    <script src="/js/index.js"></script>
+    <script src="/js/page.js"></script>
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pardnchiu.github.io/#website",
+      "url": "https://pardnchiu.github.io/",
+      "name": "Pardn Chiu Portfolio",
+      "inLanguage": [
+        "en",
+        "zh-Hant-TW",
+        "ja",
+        "ko"
+      ],
+      "publisher": {
+        "@id": "https://pardn.io/#pardnchiu"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://pardnchiu.github.io/ja/#profilepage",
+      "url": "https://pardnchiu.github.io/ja/",
+      "name": "邱敬幃 (Pardn Chiu)｜AIエージェント・Go インフラ アーキテクト・ポートフォリオ",
+      "description": "台湾のソフトウェアアーキテクト邱敬幃 (Pardn Chiu) のオープンソースポートフォリオです。Go、ローカル AI エージェント、仮想化インフラに注力し、Agenvoy、ToriiDB、HakoRun、NanoMD などを公開しています。詳しいプロフィールは pardn.io へ。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://pardnchiu.github.io/#website"
+      },
+      "mainEntity": {
+        "@id": "https://pardn.io/#pardnchiu"
+      },
+      "relatedLink": "https://pardn.io/ja/",
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "name": "Backend｜バックエンドとインフラ",
+          "url": "https://pardnchiu.github.io/ja/?folder=backend"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Frontend｜フロントエンドと iOS",
+          "url": "https://pardnchiu.github.io/ja/?folder=web"
+        },
+        {
+          "@type": "WebPageElement",
+          "name": "Production｜プロダクトとリリース済みアプリ",
+          "url": "https://pardnchiu.github.io/ja/?folder=ios"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pardn.io/#pardnchiu",
+      "name": "邱敬幃",
+      "alternateName": [
+        "Pardn Chiu",
+        "pardnchiu"
+      ],
+      "url": "https://pardn.io/",
+      "image": "https://pardn.io/logo.jpg",
+      "jobTitle": "ソフトウェアアーキテクト",
+      "description": "AIインフラとAIエージェントに取り組む台湾のソフトウェアアーキテクトで、Agenvoy、go-llm-router、ToriiDB、HakoRun、QemuRun-pve の作者です。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "TW"
+      },
+      "sameAs": [
+        "https://pardn.io/",
+        "https://www.linkedin.com/in/pardnchiu",
+        "https://github.com/pardnchiu",
+        "https://dev.to/pardnchiu",
+        "https://x.com/pardnchiu"
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+
+  <body id="body">
+    <noscript>
+      <h1>邱敬幃 (Pardn Chiu)｜Software Architect</h1>
+      <p>iOS からキャリアを始め、Web のフロントエンドとバックエンドに精通し、現在は AI エージェントと Go の仮想化インフラに注力しています。Agenvoy、go-llm-router、ToriiDB、HakoRun、QemuRun-pve、NanoMD、QuickUI などを公開しています。</p>
+      <p>詳しいプロフィール: <a href="https://pardn.io/ja/">pardn.io</a> · <a href="https://github.com/pardnchiu">GitHub</a> · <a href="https://www.linkedin.com/in/pardnchiu">LinkedIn</a></p>
+      <p><a href="/" hreflang="en">English</a> · <a href="/zh/" hreflang="zh-Hant-TW">中文</a> · <a href="/ko/" hreflang="ko">한국어</a></p>
+    </noscript>
+    <nav>
+      <section>
+        <section class="left">
+          <strong>Pardn<span>CHIU</span></strong>
+        </section>
+        <section class="center">
+          <p id="time-time">GMT--<span>/</span>--:--:--</p>
+          <p id="time-date">--- --/--/--</p>
+        </section>
+        <section class="right">
+          <span class="langs">
+            <a class="lang" href="/" hreflang="en" lang="en" aria-label="English">EN</a>
+            <a class="lang" href="/zh/" hreflang="zh-Hant-TW" lang="zh-Hant-TW" aria-label="中文">ZH</a>
+            <a class="lang" href="/ja/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page">JA</a>
+            <a class="lang" href="/ko/" hreflang="ko" lang="ko" aria-label="한국어">KO</a>
+          </span>
+        </section>
+      </section>
+    </nav>
+    <section class="center">
+      <section>
+        <section id="folder-list" class="tab folder-list">
+          <button class="folder" @click="open" data-tag="backend" data-title="Backend">
+            <div>
+              <div></div>
+            </div>
+            <strong>Backend</strong>
+          </button>
+          <button class="folder" @click="open" data-tag="web" data-title="Frontend">
+            <div>
+              <div></div>
+            </div>
+            <strong>Frontend</strong>
+          </button>
+          <button class="folder" @click="open" data-tag="ios" data-title="Production" style="font-size: 0.875rem">
+            <div>
+              <div></div>
+            </div>
+            <strong>Production</strong>
+          </button>
+        </section>
+        <section class="body">
+          <section>
+            <span :html="i18n.hello"></span>
+            <h1>{{ i18n.name }}</h1>
+            <h2>{{ i18n.title }}</h2>
+            <p :html="i18n.content"></p>
+          </section>
+          <section>
+            <section>
+              <strong>{{ i18n.social }}</strong>
+              <a href="https://github.com/pardnchiu" target="_blank"><i class="fa-brands fa-github"></i>GITHUB</a>
+              <a href="https://linkedin.com/in/pardnchiu" target="_blank"><i class="fa-brands fa-linkedin-in"></i>LINKEDIN</a>
+            </section>
+            <section>
+              <strong>{{ i18n.contact }}</strong>
+              <a href="https://x.com/pardnchiu" target="_blank" rel="me noopener"><i class="fa-brands fa-x-twitter"></i>X</a>
+              <a href="mailto:dev@pardn.io"><i class="fa-regular fa-envelope"></i>DEV@PARDN.IO</a>
+            </section>
+            <section>
+              <p>© 2024, Pardn Chiu.<br><span>Style inspired by <a href="https://whoami.craftsmanjohn.com" target="_blank">grey/jnr</a></span></p>
+            </section>
+          </section>
+        </section>
+        <footer>
+          <p>© 2024, Pardn Chiu.<br><span>Style inspired by <a href="https://whoami.craftsmanjohn.com" target="_blank">grey/jnr</a></span></p>
+        </footer>
+      </section>
+    </section>
+    <section id="pop-folder" class="pop-folder" data-show="0">
+      <nav>
+        <strong id="pop-folder-title">Web</strong>
+        <section>
+          <button @click="close">
+            <i class="fa-solid fa-circle-xmark"></i>
+          </button>
+        </section>
+      </nav>
+      <section id="pop-folder-body">
+      </section>
+    </section>
+    <section id="pop-doc" class="pop-doc" data-show="0">
+      <nav>
+        <strong id="pop-doc-title"></strong>
+        <section>
+          <button @click="close_doc">
+            <i class="fa-solid fa-circle-xmark"></i>
+          </button>
+        </section>
+      </nav>
+      <section id="pop-doc-body" class="nanomd" data-mode="light">
+      </section>
+    </section>
+  </body>
+
+</html>
