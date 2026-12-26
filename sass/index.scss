@@ -30,6 +30,10 @@ body {
     height: 100%;
     overflow: hidden scroll;
 
+    @media screen and (min-width: 1024px) {
+        overflow: hidden;
+    }
+
     &::before {
         content: "PardnChiuPardnChiuPardnChiuPardnChiu";
         z-index: 0;
